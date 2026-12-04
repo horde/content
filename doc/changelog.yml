@@ -1,4 +1,16 @@
 ---
+3.0.1:
+  api: 3.0.1
+  state:
+    release: stable
+    api: stable
+  date: 2026-12-04
+  license:
+    identifier: BSD-2-Clause
+    uri: https://spdx.org/licenses/BSD-2-Clause.html
+  notes: |-
+    refactor(config): Add an app specific ConfigState class and factory
+    chore: refresh CI bootstrap
 3.0.0:
   api: 3.0.0
   state:
@@ -8,7 +20,9 @@
   license:
     identifier: BSD-2-Clause
     uri: https://spdx.org/licenses/BSD-2-Clause.html
-  notes: "feat(registry): ship doc/registry.d snippet so content self-registers\nchore: Update workflow dependency"
+  notes: |-
+    feat(registry): ship doc/registry.d snippet so content self-registers
+    chore: Update workflow dependency
 3.0.0-RC1:
   api: 3.0.0-RC1
   state:
@@ -18,7 +32,10 @@
   license:
     identifier: BSD-2-Clause
     uri: https://spdx.org/licenses/BSD-2-Clause.html
-  notes: "feat(ui): Add content icon\nrefactor: Explicitly declare the default stack as a prestep to removing fallback logic\nrefactor: Drop the Interface suffix, it was a mistake"
+  notes: |-
+    feat(ui): Add content icon
+    refactor: Explicitly declare the default stack as a prestep to removing fallback logic
+    refactor: Drop the Interface suffix, it was a mistake
 3.0.0-beta2:
   api: 3.0.0-beta2
   state:
@@ -28,7 +45,9 @@
   license:
     identifier: BSD-2-Clause
     uri: https://spdx.org/licenses/BSD-2-Clause.html
-  notes: "chore(hordeyml): Add direct dependency on horde/rpc\nfeat: Add a modern-style RPC/InterApp API"
+  notes: |-
+    chore(hordeyml): Add direct dependency on horde/rpc
+    feat: Add a modern-style RPC/InterApp API
 3.0.0-beta1:
   api: 3.0.0-beta1
   state:
@@ -38,7 +57,15 @@
   license:
     identifier: BSD-2-Clause
     uri: https://spdx.org/licenses/BSD-2-Clause.html
-  notes: "docs: User-facing endpoints and application level usage\nrefactor: Turn Horde_Controllers into PSR-7/15 controllers\nfix: If we don't understand the format, render json\nfix: Be more intelligent about constructing the answer format\nfix: Make stricter comparisons to avoid typing issues\nfix: Make the Content_Exception messages more unique and useful in debugging\nfix: Add guards for null or unsuitable data in many places\nstyle: php-cs-fixer"
+  notes: |-
+    docs: User-facing endpoints and application level usage
+    refactor: Turn Horde_Controllers into PSR-7/15 controllers
+    fix: If we don't understand the format, render json
+    fix: Be more intelligent about constructing the answer format
+    fix: Make stricter comparisons to avoid typing issues
+    fix: Make the Content_Exception messages more unique and useful in debugging
+    fix: Add guards for null or unsuitable data in many places
+    style: php-cs-fixer
 3.0.0-alpha7:
   api: 3.0.0-alpha1
   state:
@@ -48,7 +75,12 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "fix: autoloader definition\nfix: Ensure variable sql is defined and is a string in all paths.\nstyle: Apply php-cs-fixer\nfix: Add/Update tool chain\nci: Remove test framework boilerplate\n"
+  notes: |
+    fix: autoloader definition
+    fix: Ensure variable sql is defined and is a string in all paths.
+    style: Apply php-cs-fixer
+    fix: Add/Update tool chain
+    ci: Remove test framework boilerplate
 3.0.0-alpha6:
   api: 3.0.0-alpha1
   state:
@@ -58,7 +90,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "ci: Remove test framework boilerplate\n"
+  notes: |
+    ci: Remove test framework boilerplate
 3.0.0-alpha5:
   api: 3.0.0-alpha1
   state:
@@ -68,7 +101,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "fix: Implicit nullable\n"
+  notes: |
+    fix: Implicit nullable
 3.0.0-alpha4:
   api: 3.0.0alpha1
   state:
@@ -78,7 +112,10 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 3.0.0alpha4\n[rla] Enable PHP 8.x compat.\n|+\n"
+  notes: |
+    Original version string was 3.0.0alpha4
+    [rla] Enable PHP 8.x compat.
+    |+
 3.0.0-alpha3:
   api: 3.0.0alpha1
   state:
@@ -88,7 +125,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 3.0.0alpha3\n|+"
+  notes: |-
+    Original version string was 3.0.0alpha3
+    |+
 3.0.0-alpha2:
   api: 3.0.0alpha1
   state:
@@ -98,7 +137,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 3.0.0alpha2\n|+"
+  notes: |-
+    Original version string was 3.0.0alpha2
+    |+
 3.0.0-alpha1:
   api: 3.0.0alpha1
   state:
@@ -108,7 +149,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 3.0.0alpha1\n"
+  notes: |
+    Original version string was 3.0.0alpha1
 2.0.7:
   api: 2.0.0
   state:
@@ -128,7 +170,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[jan] Officially support PHP 7.\n"
+  notes: |
+    [jan] Officially support PHP 7.
 2.0.5:
   api: 2.0.0
   state:
@@ -138,7 +181,10 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[mjr] Fix bug that was causing tag stats to be incorrectly incremented (Bug #14112).\n[mjr] Add Content_Objects_Manager::delete().\n[jan] Add unit tests for Oracle.\n"
+  notes: |
+    [mjr] Fix bug that was causing tag stats to be incorrectly incremented (Bug #14112).
+    [mjr] Add Content_Objects_Manager::delete().
+    [jan] Add unit tests for Oracle.
 2.0.4:
   api: 2.0.0
   state:
@@ -148,7 +194,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[jan] Fix date format for 'created' column.\n"
+  notes: |
+    [jan] Fix date format for 'created' column.
 2.0.3:
   api: 2.0.0
   state:
@@ -158,7 +205,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[mjr] Fix obtaining tag cloud information when filtering by objectIds.\n"
+  notes: |
+    [mjr] Fix obtaining tag cloud information when filtering by objectIds.
 2.0.2:
   api: 2.0.0
   state:
@@ -168,7 +216,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[mjr] Fix logic that could possibly lead to incorrect content types being applied to objects (Bug #12016).\n"
+  notes: |
+    [mjr] Fix logic that could possibly lead to incorrect content types being applied to objects (Bug #12016).
 2.0.1:
   api: 2.0.0
   state:
@@ -178,7 +227,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[jan] Add missing optional dependency on Horde_ElasticSearch.\n[jan] Catch exceptions from Horde_ElasticSearch.\n"
+  notes: |
+    [jan] Add missing optional dependency on Horde_ElasticSearch.
+    [jan] Catch exceptions from Horde_ElasticSearch.
 2.0.0:
   api: 2.0.0
   state:
@@ -188,7 +239,8 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "First stable release for Horde 5.\n"
+  notes: |
+    First stable release for Horde 5.
 2.0.0-beta1:
   api: 2.0.0beta1
   state:
@@ -198,7 +250,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 2.0.0beta1\nFirst beta release for Horde 5.\n"
+  notes: |
+    Original version string was 2.0.0beta1
+    First beta release for Horde 5.
 1.0.4:
   api: 1.0.0
   state:
@@ -218,7 +272,11 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[mjr] Honor the limit and radius parameters.\n[mjr] Fix getObjects method when passing object_id (Bug# 10439).\n[mjr] Fix including all non-aggregate fields in GROUP BY clause (Bug# 10419).\n[jan] Fix commandline scripts (Bug #10656).\n"
+  notes: |
+    [mjr] Honor the limit and radius parameters.
+    [mjr] Fix getObjects method when passing object_id (Bug# 10439).
+    [mjr] Fix including all non-aggregate fields in GROUP BY clause (Bug# 10419).
+    [jan] Fix commandline scripts (Bug #10656).
 1.0.2:
   api: 1.0.0
   state:
@@ -228,7 +286,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[mjr] Fix broken tag cloud queries due to missing GROUP BY fields (Bug #10419)\n[mjr] Prevent tagging with empty strings.\n"
+  notes: |
+    [mjr] Fix broken tag cloud queries due to missing GROUP BY fields (Bug #10419)
+    [mjr] Prevent tagging with empty strings.
 1.0.1:
   api: 1.0.0
   state:
@@ -238,7 +298,10 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "[mjr] Enforce that object and type names are always taken as a string (Bug #10171).\n[mjr] Updated unit tests to new test structure.\n[mjr] Prevent tagging with empty tags.\n"
+  notes: |
+    [mjr] Enforce that object and type names are always taken as a string (Bug #10171).
+    [mjr] Updated unit tests to new test structure.
+    [mjr] Prevent tagging with empty tags.
 1.0.0:
   api: 1.0.0
   state:
@@ -248,7 +311,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "First stable release for Horde 4.\n[jan] Fix case-insensitive filtering of duplicate tags (Bug #9617).\n"
+  notes: |
+    First stable release for Horde 4.
+    [jan] Fix case-insensitive filtering of duplicate tags (Bug #9617).
 1.0.0-RC2:
   api: 1.0.0
   state:
@@ -258,7 +323,10 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 1.0.0RC2\nSecond release candidate for Horde 4.\n[jan] Rename all scripts to be prefixed with content- (Request #9647).\n"
+  notes: |
+    Original version string was 1.0.0RC2
+    Second release candidate for Horde 4.
+    [jan] Rename all scripts to be prefixed with content- (Request #9647).
 1.0.0-RC1:
   api: 1.0.0
   state:
@@ -268,7 +336,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 1.0.0RC1\nFirst release candidate for Horde 4.\n"
+  notes: |
+    Original version string was 1.0.0RC1
+    First release candidate for Horde 4.
 1.0.0-beta1:
   api: 1.0.0
   state:
@@ -278,7 +348,9 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 1.0.0beta1\nFirst beta release for Horde 4.\n"
+  notes: |
+    Original version string was 1.0.0beta1
+    First beta release for Horde 4.
 1.0.0-alpha1:
   api: 1.0.0
   state:
@@ -288,4 +360,6 @@
   license:
     identifier: BSD-2-Clause
     uri: http://www.horde.org/licenses/bsd
-  notes: "Original version string was 1.0.0alpha1\nFirst alpha release for Horde 4.\n"
+  notes: |
+    Original version string was 1.0.0alpha1
+    First alpha release for Horde 4.
