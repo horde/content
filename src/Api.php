@@ -10,6 +10,11 @@ use Horde\Core\Api\ApiInterfaceListProvider;
 
 class Api implements ApiInterfaceListProvider
 {
+    public function methods(): array
+    {
+        return [];
+    }
+
     public function getApiInterfaceList(): array
     {
         return [
